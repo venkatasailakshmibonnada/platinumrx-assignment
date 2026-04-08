@@ -1,6 +1,6 @@
 # PlatinumRx Data Analyst Assignment
 
-## Candidate: Venka
+## Candidate: Venkatasailakshmi
 ## Date: April 2026
 
 ---
